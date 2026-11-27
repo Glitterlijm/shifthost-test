@@ -1,0 +1,38 @@
+name: ShiftHost
+options:
+  bundleIdPrefix: eu.shifthost
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    VERSIONING_SYSTEM: apple-generic
+    SWIFT_VERSION: "5.0"
+targets:
+  ShiftHost:
+    type: application
+    platform: iOS
+    sources:
+      - path: ShiftHost
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: eu.shifthost.app
+        PRODUCT_NAME: ShiftHost
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: ShiftHost
+        INFOPLIST_KEY_NSCameraUsageDescription: "De camera wordt gebruikt om de QR-code op waardebonnen te scannen."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        CODE_SIGN_STYLE: Automatic
+schemes:
+  ShiftHost:
+    build:
+      targets:
+        ShiftHost: all
